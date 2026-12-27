@@ -10,14 +10,18 @@ A beginner-friendly Data Analysis internship project scaffold for Weeks 3–4.
 ## Important data note
 `data/cloud_usage.csv` is **synthetic sample data** created for development and testing. It is not real cloud billing or customer telemetry. Replace it with approved internship data if provided, and document the source.
 
+
 ## Windows setup
+
+Open this folder in VS Code, then run these commands in the terminal one by one:
+
+```powershell
 py -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 python -m streamlit run app.py
-
 If `py` is unavailable but `python` works, use `python` instead.
 
 ## Project files
