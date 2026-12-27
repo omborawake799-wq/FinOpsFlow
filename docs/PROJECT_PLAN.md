@@ -26,3 +26,27 @@
 - [ ] Commit actual completed work with meaningful messages.
 - [ ] Update README with environment, run instructions, metric definitions, results, and limitations.
 - [ ] Prepare final presentation using measured results, not invented claims.
+
+## Measured Results
+
+### Week 3 – Unit Economics
+- Total cloud cost: $1,657.18
+- Total active user-days: 3,082
+- Latest cost per active user: $0.4897
+- Dataset coverage: 30 days (November 2026)
+- Total records: 3,082
+
+### Week 4 – Anomaly Detection
+- Total days analyzed: 30
+- Normal days: 28
+- Anomaly days: 2
+- Actual anomaly percentage: 6.67%
+- Detection method: Isolation Forest
+- Contamination setting: 0.05
+- Random state: 42
+
+Flagged dates:
+- 2026-11-12: Daily cost $127.1217
+- 2026-11-24: Daily cost $105.7362
+
+These are statistical anomalies in synthetic sample data, not confirmed billing errors.
