@@ -1,13 +1,13 @@
 # FinOpsFlow implementation plan
 
 ## Week 3 – Unit economics and dashboard
-- [ ] Validate data types, missing values, duplicates, and date coverage.
-- [ ] Define an active user consistently (at least one recorded usage event on a date).
-- [ ] Calculate DAU as distinct users per day.
-- [ ] Aggregate daily cloud cost by date.
-- [ ] Calculate cost per active user = daily cost / DAU.
-- [ ] Validate calculations manually for at least two dates.
-- [ ] Build Streamlit KPI and trend views.
+- [x] Validate data types, missing values, duplicates, and date coverage.
+- [x] Define an active user consistently (at least one recorded usage event on a date).
+- [x] Calculate DAU as distinct users per day.
+- [x] Aggregate daily cloud cost by date.
+- [x] Calculate cost per active user = daily cost / DAU.
+- [x] Validate calculations manually for at least two dates.
+- [x] Build Streamlit KPI and trend views.
 - [ ] Record assumptions and limitations.
 
 ## Week 4 – Anomaly detection and cost flow
